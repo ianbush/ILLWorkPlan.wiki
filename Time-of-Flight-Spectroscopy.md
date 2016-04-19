@@ -7,5 +7,7 @@ Tasks:
  * Demo Mantid workflow to instrument scientists at ILL
  * Understand what is going on under the hood in Mantid
 * Create requirements document for missing features
+ * This will require working closely with instrument scientists at ILL
 * Implement missing features
+ * This will require working closely with instrument scientists at ILL
 * Evaluate Mantid results against LAMP and resolve any major discrepancies
