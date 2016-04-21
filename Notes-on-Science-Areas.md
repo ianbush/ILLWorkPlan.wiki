@@ -22,6 +22,13 @@ These are the approximate steps required for any technique area.
 * The Mantid results will need to be verfied. These will most likely normally be done against LAMP. Any large discrepancies should be understood, and the correct behaviour determined.
 * Add a GUI interface if desired, and work on any other usability issues.
 
+Approximate breakdowns in time for these might be:
+* 25% - Evaluate LAMP and Mantid
+* 10% - Define new requirements
+* 40% - Implementation of new algorithms
+* 10% - Results validation
+* 15% - GUI interface
+
 ## Time of Flight Spectroscopy
 
 ISIS and SNS take two different approaches. ISIS relies mostly on Python scripts while the SNS use workflow algorithms. The SNS approach is more likely to be the one to follow.
@@ -38,6 +45,16 @@ Tasks:
 
 Relevant contacts are Alex Buts at ISIS and Stuart Campbell at SNS.
 
-## Time of Flight Spectroscopy - Event Mode for Single Crystal
+## Time of Flight Spectroscopy - Event Mode
+
+The second block of 6 months is intended to focus on event mode data collection.
+
+## Backscattering
+
+A lot of work has already been implemented in Mantid for IN16b by Spencer Howells. Hence the time required on this should be relatively short, and much of it will focus on validation and switching over to using Mantid.
+
+## Powder Diffraction
+
+This will be different from anything used currently in Mantid.
 
 
