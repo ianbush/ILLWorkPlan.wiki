@@ -1,3 +1,16 @@
+## Startup Activities
+* [C++ new starter exercise in Mantid](http://www.mantidproject.org/New_Starter_C%2B%2B_introduction) - approximately 5 days
+* Skype code review with other developers for the C++ exercise
+* Go through the [Mantid training course](http://www.mantidproject.org/Documentation) self-paced - approximately 2 - 3 days
+ * [Mantid Basic Course](http://www.mantidproject.org/Mantid_Basic_Course)
+ * [Introduction to Python](http://www.mantidproject.org/Introduction_To_Python) - very basic, only needed for anyone not familiar with Python
+ * [Python in Mantid](http://www.mantidproject.org/Python_In_Mantid)
+ * [Extending Python with Mantid](http://www.mantidproject.org/Extending_Mantid_With_Python)
+* Read the [Architecture Design Document](https://github.com/mantidproject/documents/blob/master/Design/ArchitectureDesignDocument.doc)
+* Meetings with scientists in technique areas each person will be working on
+
+## General Approach for Any Technique Area
+
 These are the approximate steps required for any technique area.
 
 * Understand the workflow in LAMP. Talk to computing group and instrument scientists to understand how the workflows work, including any shortcomings.
@@ -8,3 +21,23 @@ These are the approximate steps required for any technique area.
 * Implement features required in Mantid. This should be done in close collaboration with instrument scientists to ensure the new techniques are implemented correctly. The focus here would be implementing the algorithms, not adding the GUI.
 * The Mantid results will need to be verfied. These will most likely normally be done against LAMP. Any large discrepancies should be understood, and the correct behaviour determined.
 * Add a GUI interface if desired, and work on any other usability issues.
+
+## Time of Flight Spectroscopy
+
+ISIS and SNS take two different approaches. ISIS relies mostly on Python scripts while the SNS use workflow algorithms. The SNS approach is more likely to be the one to follow.
+
+Tasks:
+* Evaluate what exists in LAMP and Mantid
+ * Look at both SNS and ISIS workflows to determine which is the most useful approach
+ * See if any extra work is required on the loaders - e.g. with configence levels, check format of NeXuS files
+* Create requirements document for missing features
+ * This will require working closely with instrument scientists at ILL
+* Implement missing features
+ * This will require working closely with instrument scientists at ILL
+* Evaluate Mantid results against LAMP and resolve any major discrepancies
+
+Relevant contacts are Alex Buts at ISIS and Stuart Campbell at SNS.
+
+## Time of Flight Spectroscopy - Event Mode for Single Crystal
+
+
