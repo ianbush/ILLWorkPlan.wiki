@@ -9,6 +9,12 @@
 * Read the [Architecture Design Document](https://github.com/mantidproject/documents/blob/master/Design/ArchitectureDesignDocument.doc)
 * Meetings with scientists in technique areas each person will be working on
 
+## Project Related Activities
+
+During the day to day development some time will be required for reviewing pull requests from the wider Mantid project. In turn, our own pull requests will be reviewed by the wider team.
+
+Official Mantid releases happen every 4 months. At these times a couple of days of manual testing will be required by developers for manual testing. Post release developers at the ILL will need to take up a couple of weeks to work on maintenance tasks for the project too.
+
 ## General Approach for Any Technique Area
 
 These are the approximate steps required for any technique area.
@@ -22,12 +28,14 @@ These are the approximate steps required for any technique area.
 * The Mantid results will need to be verfied. These will most likely normally be done against LAMP. Any large discrepancies should be understood, and the correct behaviour determined.
 * Add a GUI interface if desired, and work on any other usability issues.
 
-Approximate breakdowns in time for these might be:
+Each technique area will vary in the breakdown of time for different tasks, depending on work already done and new requirements in Mantid. These tasks will also work in iterative cycles to a certain extent, for example during validaiton new requirements may be found. 
+
+A breakdown of work on these areas might look something like the following:
 * 25% - Evaluate LAMP and Mantid
-* 10% - Define new requirements
-* 40% - Implementation of new algorithms
-* 10% - Results validation
-* 15% - GUI interface
+* 15% - Define new requirements
+* 20% - Implementation of new algorithms
+* 20% - Results validation
+* 20% - GUI interface
 
 ## Time of Flight Spectroscopy
 
