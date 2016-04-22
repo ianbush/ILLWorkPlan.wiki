@@ -39,7 +39,7 @@ A breakdown of work on these areas might look something like the following:
 
 ## Scanning Instruments
 
-Separate document to be created on this.
+Separate document to be created on this. See [this document](https://github.com/mantidproject/documents/blob/master/Design/HandlingMovingInstruments.md) for more information on requirements.
 
 ## Time of Flight Spectroscopy
 
