@@ -37,6 +37,10 @@ A breakdown of work on these areas might look something like the following:
 * 20% - Results validation
 * 20% - GUI interface
 
+## Scanning Instruments
+
+Separate document to be created on this.
+
 ## Time of Flight Spectroscopy
 
 ISIS and SNS take two different approaches. ISIS relies mostly on Python scripts while the SNS use workflow algorithms. The SNS approach is more likely to be the one to follow.
@@ -59,10 +63,30 @@ The second block of 6 months is intended to focus on event mode data collection.
 
 ## Backscattering
 
-A lot of work has already been implemented in Mantid for IN16b by Spencer Howells. Hence the time required on this should be relatively short, and much of it will focus on validation and switching over to using Mantid.
+A lot of work has already been implemented in Mantid for IN16b by Elliot Oram with help from Spencer Howells. Hence the time required on this should be relatively short, and much of it will focus on filling in any gaps.
 
 ## Powder Diffraction
 
-This will be different from anything used currently in Mantid.
+This will likely be different from anything used currently in Mantid. A variety of people have some knowledge of this, Nick Draper, Martyn Gigg, Pete Peterson, Shahroz Ahmed and Federico Pouzols.
+
+## Liquid Diffraction
+
+May require implementation of absorption/multiple scattering corrections - Paalman-Pings currently in Mantid.
+
+## Strain Scattering
+
+Talk to Federico Pouzols.
+
+## SANS
+
+Could be that work done for HFIR at the SNS is most relevant - another reactor. Mathieu Doucet at the SNS knows most about this approach.
+
+## Time of Flight - Reflectometry
+
+SNS are starting to move towards the ISIS way of doing this. Useful contacts for this are Owen Arnold, Raquel Alvarez and Matt King.
+
+## Live data analysis
+
+Mantid already has the listener to fill the workspace, better suited to events. At ISIS there is a simple TCP/IP port with a buffer. SNS have something more sophisticated which can pick up from, for example, the beginning of a run. Here events are streamed from files.
 
 
